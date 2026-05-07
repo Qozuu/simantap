@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SiManTap — Platform Manajemen Apartemen Cerdas</title>
+
+  <!-- ═══ STYLESHEET ═══ -->
+  <link rel="stylesheet" href="css/styles.css"/>
+</head>
+<body>
+
+  <!-- ═══════════ LOGIN SCREEN ═══════════ -->
+  <!-- Render oleh: auth.js → doLogin(), quickLogin() -->
+
+  <!-- ═══════════ ABSENSI SCREEN ═══════════ -->
+  <!-- Render oleh: auth.js → showAbsenScreen(), doCheckIn(), doCheckOut() -->
+
+  <!-- ═══════════ APP SCREEN ═══════════ -->
+  <!-- Render oleh: roles.js → switchRole(), navigateTo() -->
+  <!-- Konten halaman diisi oleh: pages/pages.js → pages[id]() -->
+
+  <!-- ═══════════ WA CHATBOT FLOAT ═══════════ -->
+  <!-- Render oleh: modules/chatbot.js → openWAFloat(), sendToAI() -->
+
+  <!-- ──────────────────────────────────────── -->
+  <!--  Semua elemen HTML dinamis dirender via  -->
+  <!--  JavaScript (lihat js/modules/auth.js)   -->
+  <!-- ──────────────────────────────────────── -->
+
+  <!-- ═══ SCRIPTS — urutan penting ═══ -->
+
+  <!-- 1. Konfigurasi role & navigasi -->
+  <script src="js/modules/roles.js"></script>
+
+  <!-- 2. Auth: login, absensi, logout -->
+  <script src="js/modules/auth.js"></script>
+
+  <!-- 3. Page renderers (semua halaman per role) -->
+  <script src="js/pages/pages.js"></script>
+
+  <!-- 4. Action handlers & modal UI -->
+  <script src="js/modules/actions.js"></script>
+
+  <!-- 5. AI Chatbot (WA float panel) -->
+  <script src="js/modules/chatbot.js"></script>
+
+</body>
+</html>

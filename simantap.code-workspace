@@ -1,0 +1,40 @@
+{
+  "folders": [
+    { "name": "🏢 SiManTap (Root)", "path": "." },
+    { "name": "🌐 Frontend",         "path": "./frontend" },
+    { "name": "⚙️ Backend API",      "path": "./backend" }
+  ],
+  "settings": {
+    "editor.tabSize": 2,
+    "editor.formatOnSave": true,
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "files.exclude": {
+      "backend/node_modules": true
+    },
+    "emmet.includeLanguages": { "javascript": "html" },
+    "liveServer.settings.port": 5500,
+    "liveServer.settings.root": "/frontend"
+  },
+  "extensions": {
+    "recommendations": [
+      "esbenp.prettier-vscode",
+      "ritwickdey.LiveServer",
+      "dbaeumer.vscode-eslint",
+      "humao.rest-client",
+      "bradlc.vscode-tailwindcss"
+    ]
+  },
+  "launch": {
+    "version": "0.2.0",
+    "configurations": [
+      {
+        "type": "node",
+        "request": "launch",
+        "name": "▶ Jalankan Backend",
+        "program": "${workspaceFolder}/backend/server.js",
+        "envFile": "${workspaceFolder}/backend/.env",
+        "console": "integratedTerminal"
+      }
+    ]
+  }
+}
